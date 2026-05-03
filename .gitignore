@@ -1,0 +1,17 @@
+# Go build outputs
+/foleya
+/foleyaussy
+/*.exe
+/*.exe~
+/*.dll
+/*.so
+/*.dylib
+/*.test
+/*.out
+
+# Dependency/vendor cache
+/vendor/
+
+# Tournament marker
+.built
+.failed
